@@ -13,4 +13,17 @@
   * [[edm:Event|EDMObjectTemplatesProviders#wiki-edmEvent]]
   * [[edm:PhysicalThing|EDMObjectTemplatesProviders#wiki-edmPhysicalThing]]
 
-
+* [[EDMObjectTemplatesEuropeana]]
+  * [[edm:ProvidedCHO|EDMObjectTemplatesEuropeana#wiki-edmProvidedCHO]]
+  * [[ore:Proxy|EDMObjectTemplatesEuropeana#wiki-oreProxy]]
+  * [[ore:Aggregation|EDMObjectTemplatesEuropeana#wiki-oreAggregation]]
+  * [[edm:Webresource|EDMObjectTemplatesEuropeana#wiki-edmWebresource]]
+  * [[edm:Agent|EDMObjectTemplatesEuropeana#wiki-edmAgent]]
+  * [[foaf:Organization|EDMObjectTemplatesEuropeana#wiki-foafOrganization]]
+  * [[edm:Place|EDMObjectTemplatesEuropeana#wiki-edmPlace]]
+  * [[edm:Timespan|EDMObjectTemplatesEuropeana#wiki-edmTimespan]]
+  * [[skos:Concept|EDMObjectTemplatesEuropeana#wiki-skosConcept]]
+  * [[cc:License|EDMObjectTemplatesEuropeana#wiki-ccLicense]]
+  * [[edm:Dataset|EDMObjectTemplatesEuropeana#wiki-edmDataset]]
+  * [[edm:Event|EDMObjectTemplatesEuropeana#wiki-edmEvent]]
+  * [[edm:Physicalthing|EDMObjectTemplatesEuropeana#wiki-edmPhysicalthing]]
