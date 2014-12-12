@@ -22,7 +22,7 @@ Info sources:
 - [ESE-EDM mapping rules](http://europeanalabs.eu/wiki/EDMPrototypingTask15#ESE-EDMMappingrules) give a distribution of ESE properties between proxies and aggregations
 
 |Properties|Value type|Cardinality|
-|----------|----------|-----------|
+|----------|------------|-----------|
 |**dc:contributor**|literal or reference| min 0, max unbounded|
 |**dc:coverage**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage or dcterms:spatial is mandatory|
 |**dc:creator**|literal or reference| min 0, max unbounded|
@@ -89,7 +89,8 @@ Info sources:
 
 Properties that can be applied:
 
-|-------|--------|------|
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
 |ore:aggregates (in principle only stated via edm:hasView and edm:aggregatedCHO statements)| reference|min 0, max unbounded|
 |**edm:aggregatedCHO**| reference (of the item)|min 1, max 1|
 |**edm:dataProvider**| literal or reference _(later, once we have a provider's file)_|min 1, max 1|
@@ -110,7 +111,8 @@ Properties that can be applied:
 
 Properties that can be applied:
 
-|-------|--------|------|
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
 |**dc:creator**| literal or reference|min 0, max unbounded|
 |**dc:description**| literal or reference|min 0, max unbounded|
 |**dc:format**| literal or reference|min 0, max unbounded|
@@ -141,7 +143,8 @@ Info sources:
 
 Properties that can be applied:
 
-|-------|--------|------|
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
 |**skos:prefLabel**| literal|min 0, max 1 per lang tag|
 |**skos:altLabel** skos:hiddenLabel| literal|min 0, max unbounded|
 |**skos:note** _(for e.g., biographical notes)_ |literal|min 0, max unbounded|
@@ -182,7 +185,8 @@ Info sources:
 
 Properties that can be applied:
 
-|-------|--------|------|
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
 |**wgs84_pos:lat**| floating point|min 0, max 1|
 |**wgs84_pos:long**| floating point|min 0, max 1|
 |**wgs84_pos:alt**| floating point|min 0, max 1|
@@ -206,7 +210,8 @@ Info sources:
 
 Properties that can be applied:
 
-|-------|--------|------|
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
 |**skos:prefLabel**| literal|min 0, max 1 per lang tag|
 |**skos:altLabel**, skos:hiddenLabel| literal|min 0, max unbounded|
 |**skos:note**| literal|min 0, max unbounded|
@@ -228,7 +233,8 @@ Properties that can be applied:
 
 Properties that can be applied:
 
-|-------|--------|------|
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
 |**skos:prefLabel**| literal|min 0, max 1 per lang tag|
 |**skos:altLabel**, skos:hiddenLabel| literal|min 0, max unbounded|
 |**skos:broader, skos:narrower, skos:related**| reference (to a Concept)|min 0, max unbounded|
@@ -245,8 +251,8 @@ Properties that can be applied:
 
 Properties that can be applied:
 
-|Header1|Header2|Header3|
-|-------|--------|------|
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
 |**odrl:inheritFrom**| ref|min 1, max 1|
 |**cc:deprecatedOn**| ref|min 0, max 1|
 
@@ -259,7 +265,8 @@ For implementing the Danube requirement "Contextual Data ingestion" ([#1282](htt
 
 Properties that can be applied:
 
-|-------|--------|------|
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
 |dc:title| literal|min 0, max unbounded|
 |dc:creator| literal or reference|min 0, max unbounded|
 |skos:hasTopConcept| reference (to a concept)|min 0, max unbounded|
@@ -276,7 +283,8 @@ Info sources:
 
 Properties that can be applied:
 
-|-------|--------|------|
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
 |edm:happenedAt| reference (to a Place)|min 0, max unbounded|
 |edm:occuredAt| reference (to a TimeSpan)|min 0, max unbounded|
 |owl:sameAs| reference (to an Event)|min 0, max unbounded|
@@ -299,7 +307,8 @@ This is one is less relevant now. The potential properties are the same as for t
 
 Properties that can be applied:
 
-|-------|--------|------|
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
 |dc:contributor| literal or reference|min 0, max unbounded|
 |dc:coverage| literal or reference|min 0, max unbounded|
 |dc:creator| literal or reference|min 0, max unbounded|
