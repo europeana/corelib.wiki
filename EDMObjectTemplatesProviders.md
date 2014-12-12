@@ -2,7 +2,7 @@
 
 **Note:** Properties that are not shown in **bold type** will not be implemented.
 
-For introduction and general documentation on this page, see [http://europeanalabs.eu/wiki/EDMXMLSchema](http://europeanalabs.eu/wiki/EDMXMLSchema) **. The corresponding XML schema can be accessed at [http://github.com/europeana/corelib/tree/master/corelib-solr-definitions/src/main/resources/eu](http://github.com/europeana/corelib/tree/master/corelib-solr-definitions/src/main/resources/eu)**
+For introduction and general documentation on this page, see [http://europeanalabs.eu/wiki/EDMXMLSchema](http://europeanalabs.eu/wiki/EDMXMLSchema). **The corresponding XML schema can be accessed at [http://github.com/europeana/corelib/tree/master/corelib-solr-definitions/src/main/resources/eu](http://github.com/europeana/corelib/tree/master/corelib-solr-definitions/src/main/resources/eu)**
 
 **Note:** in the following all resources have identifiers, which are left implicit in the documentation. These identifiers could be "external" identifiers, e.g. HTTP URIs.
 
@@ -21,7 +21,6 @@ Info sources:
 
 - [ESE-EDM mapping rules](http://europeanalabs.eu/wiki/EDMPrototypingTask15#ESE-EDMMappingrules) give a distribution of ESE properties between proxies and aggregations
 
-|Header1|Header2|Header3|
 |-------|--------|------|
 |**dc:contributor**|literal or reference| min 0, max unbounded|
 |**dc:coverage**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage or dcterms:spatial is mandatory|
@@ -89,7 +88,6 @@ Info sources:
 
 Properties that can be applied:
 
-|Header1|Header2|Header3|
 |-------|--------|------|
 |ore:aggregates (in principle only stated via edm:hasView and edm:aggregatedCHO statements)| reference|min 0, max unbounded|
 |**edm:aggregatedCHO**| reference (of the item)|min 1, max 1|
@@ -111,7 +109,6 @@ Properties that can be applied:
 
 Properties that can be applied:
 
-|Header1|Header2|Header3|
 |-------|--------|------|
 |**dc:creator**| literal or reference|min 0, max unbounded|
 |**dc:description**| literal or reference|min 0, max unbounded|
@@ -143,7 +140,6 @@ Info sources:
 
 Properties that can be applied:
 
-|Header1|Header2|Header3|
 |-------|--------|------|
 |**skos:prefLabel**| literal|min 0, max 1 per lang tag|
 |**skos:altLabel** skos:hiddenLabel| literal|min 0, max unbounded|
@@ -185,7 +181,6 @@ Info sources:
 
 Properties that can be applied:
 
-|Header1|Header2|Header3|
 |-------|--------|------|
 |**wgs84_pos:lat**| floating point|min 0, max 1|
 |**wgs84_pos:long**| floating point|min 0, max 1|
@@ -210,7 +205,6 @@ Info sources:
 
 Properties that can be applied:
 
-|Header1|Header2|Header3|
 |-------|--------|------|
 |**skos:prefLabel**| literal|min 0, max 1 per lang tag|
 |**skos:altLabel**, skos:hiddenLabel| literal|min 0, max unbounded|
@@ -233,7 +227,6 @@ Properties that can be applied:
 
 Properties that can be applied:
 
-|Header1|Header2|Header3|
 |-------|--------|------|
 |**skos:prefLabel**| literal|min 0, max 1 per lang tag|
 |**skos:altLabel**, skos:hiddenLabel| literal|min 0, max unbounded|
@@ -265,7 +258,6 @@ For implementing the Danube requirement "Contextual Data ingestion" ([#1282](htt
 
 Properties that can be applied:
 
-|Header1|Header2|Header3|
 |-------|--------|------|
 |dc:title| literal|min 0, max unbounded|
 |dc:creator| literal or reference|min 0, max unbounded|
@@ -283,7 +275,6 @@ Info sources:
 
 Properties that can be applied:
 
-|Header1|Header2|Header3|
 |-------|--------|------|
 |edm:happenedAt| reference (to a Place)|min 0, max unbounded|
 |edm:occuredAt| reference (to a TimeSpan)|min 0, max unbounded|
@@ -307,7 +298,6 @@ This is one is less relevant now. The potential properties are the same as for t
 
 Properties that can be applied:
 
-|Header1|Header2|Header3|
 |-------|--------|------|
 |dc:contributor| literal or reference|min 0, max unbounded|
 |dc:coverage| literal or reference|min 0, max unbounded|
