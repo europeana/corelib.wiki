@@ -20,8 +20,9 @@ All descriptive metadata for the ingested object will be represented attached to
 Info sources:
 
 - [ESE-EDM mapping rules](http://europeanalabs.eu/wiki/EDMPrototypingTask15#ESE-EDMMappingrules) give a distribution of ESE properties between proxies and aggregations
+
 |Properties|Value type|Cardinality|
-|-------|--------|------|
+|----------|----------|-----------|
 |**dc:contributor**|literal or reference| min 0, max unbounded|
 |**dc:coverage**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage or dcterms:spatial is mandatory|
 |**dc:creator**|literal or reference| min 0, max unbounded|
