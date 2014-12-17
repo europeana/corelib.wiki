@@ -72,7 +72,6 @@ Info sources:
 |**edm:isSuccessorOf**|reference| min 0, max unbounded|
 |**edm:realizes**|reference| min 0, max unbounded|
 |**edm:type**|literal| (TEXT-VIDEO-SOUND-IMAGE-3D) min 1, max1|
-|edm:unstored|literal| min 0, max unbounded|
 |edm:wasPresentAt| reference| min 0, max unbounded|
 |**owl:sameAs**|reference| min 0, max unbounded|
 |rdf:type| reference| min 0, max unbounded|
