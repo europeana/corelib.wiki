@@ -242,7 +242,7 @@ Properties that can be applied:
 |**ebucore:frameRate**| literal|min 0, max 1|
 |**edm:hasColorSpace**| literal|min 0, max 1|
 |**edm:componentColor**| literal|min 0, max 6|
-|**ebucore:orientation**| literal or reference|min 0, max 1|
+|**ebucore:orientation**| literal|min 0, max 1|
 |**ebucore:audiochannelNumber**| literal|min 0, max 1|
 |**rdf:type**| reference|min 0, max 1|
 
