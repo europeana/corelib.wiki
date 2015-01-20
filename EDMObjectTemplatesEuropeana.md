@@ -229,6 +229,23 @@ Properties that can be applied:
 |**edm:isNextInSequence**| reference|min 0, max unbounded|
 |**edm:rights**| reference(URI)|min 0, max 1|
 |**owl:sameAs**| reference|min 0, max unbounded|
+|**edm:codecName**| literal|min 0, max 1|
+|**ebucore:hasMimeType**| literal|min 0, max 1|
+|**ebucore:fileByteSize**| literal|min 0, max 1|
+|**ebucore:duration**| literal|min 0, max 1|
+|**ebucore:width**| literal|min 0, max 1|
+|**ebucore:height**| literal|min 0, max 1|
+|**edm:spatialResolution**| literal|min 0, max 1|
+|**ebucore:sampleSize**| literal|min 0, max 1|
+|**ebucore:sampleRate**| literal|min 0, max 1|
+|**ebucore:bitRate**| literal|min 0, max 1|
+|**ebucore:frameRate**| literal|min 0, max 1|
+|**edm:hasColorSpace**| literal|min 0, max 1|
+|**edm:componentColor**| literal|min 0, max 6|
+|**ebucore:orientation**| literal or reference|min 0, max 1|
+|**ebucore:audiochannelNumber**| literal|min 0, max 1|
+|**rdf:type**| reference|min 0, max 1|
+
 
 ## Classes for contextual resources[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#Classesforcontextualresources)
 
@@ -375,6 +392,11 @@ Properties that can be applied:
 | **dcterms:created**| literal| min 1, max 1|
 | **dcterms:extent** |literal| min 0, max 1|
 | **adms:status** |literal| min 1, max 1|
+
+### edm:FullTextResource
+This class has been created for the Technical Metadata Profile to be used with rdf:type to indicate that an edm:WebResource is a full-text resource.
+
+
 
 #### skos:ConceptScheme[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#skos:ConceptScheme)
 
