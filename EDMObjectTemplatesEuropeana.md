@@ -381,8 +381,8 @@ Properties that can be applied:
 | **odrl:inheritFrom**| ref| min 1, max 1|
 | **cc:deprecatedOn**| ref| min 0, max 1|
 
-<a name='edmDataset'/>
-### edm:Dataset[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Dataset)
+<a name='dcatDataset'/>
+### dcat:Dataset[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#dcat:Dataset)
 
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
