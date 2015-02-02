@@ -188,7 +188,6 @@ Properties that can be applied:
 |**dc:rights**| literal or reference|min 0, max unbounded|
 |**edm:rights**| reference|min 1, max 1|
 |**edm:ugc**| literal (true)|min 0, max 1|
-|edm:unstored| literal|min 0, max unbounded|
 |ore:aggregates (in principle only stated via edm:hasView and edm:aggregatedCHO statements)’‘‘| reference|min 0, max unbounded|
 
 - Europeana Aggregation: resource of type edm:EuropeanaAggregation
