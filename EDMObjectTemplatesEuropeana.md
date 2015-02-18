@@ -196,7 +196,7 @@ Properties that can be applied:
 |----------|------------|-----------|
 |**dc:creator**| with literal "Europeana" as object _later could be a reference_|min 0, max 1|
 |**edm:aggregatedCHO**| reference|min 1, max 1|
-|**edm:collectionName**| literal|min 0, max 1|
+|**edm:datasetName**| literal|min 0, max 1|
 |**edm:country**| literal|min 1, max 1|
 |**edm:hasView**| reference. Unlikely to be needed in this aggregation|min 0, max unbounded|
 |**edm:isShownBy**| reference. Unlikely to be needed in this aggregation|min 0, max 1|
