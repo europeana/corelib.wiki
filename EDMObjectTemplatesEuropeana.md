@@ -1,6 +1,6 @@
 **Note:** Properties that are not shown in **bold type** will not be implemented.
 
-For introduction and general documentation on this page, see [http://europeanalabs.eu/wiki/EDMXMLSchema](http://europeanalabs.eu/wiki/EDMXMLSchema)
+For introduction and general documentation on this page, see [http://old.europeanalabs.eu/wiki/EDMXMLSchema](http://old.europeanalabs.eu/wiki/EDMXMLSchema)
 
 **The corresponding XML schema can be accessed at [https://github.com/europeana/corelib/tree/master/corelib-edm-definitions/src/main/resources/eu](https://github.com/europeana/corelib/tree/master/corelib-edm-definitions/src/main/resources/eu)**
 
