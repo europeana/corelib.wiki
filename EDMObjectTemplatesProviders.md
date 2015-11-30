@@ -60,7 +60,7 @@ Info sources:
 |**dcterms:spatial**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage or dcterms:spatial is mandatory|
 |**dcterms:tableOfContents**|literal or reference| min 0, max unbounded|
 |**dcterms:temporal**|literal or reference| min 0, max unbounded|
-|**edm:currentLocation**|reference| min 0, max 1|
+|**edm:currentLocation**|reference| min 0, max unbounded|
 |**edm:hasMet**|reference| min 0, max unbounded|
 |**edm:hasType**|reference or literal| min 0, max unbounded|
 |**edm:incorporates**|reference| min 0, max unbounded|
@@ -102,6 +102,7 @@ Properties that can be applied:
 |**edm:rights**| reference|min 1, max 1|
 |**edm:ugc**| literal (true)|min 0, max 1|
 |edm:unstored| literal|min 0, max unbounded|
+|**dpla:intermediateProvider**| literal ore reference|min 0, max unbounded|
 
 <a name='edmWebresource'/>
 ### edm:WebResource for digital representations[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:WebResourcefordigitalrepresentations)
@@ -127,6 +128,7 @@ Properties that can be applied:
 |**edm:isNextInSequence**| reference|min 0, max unbounded|
 |**edm:rights**| reference(URI)|min 0, max 1|
 |**owl:sameAs**| reference|min 0, max unbounded|
+|**wdrs:describedby**| reference|min 0, max 1|
 
 ## Classes for contextual resources[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#Classesforcontextualresources)
 
@@ -345,7 +347,7 @@ Properties that can be applied:
 |dcterms:spatial| literal or reference|min 0, max unbounded|
 |dcterms:tableOfContents| literal or reference|min 0, max unbounded|
 |dcterms:temporal| literal or reference|min 0, max unbounded|
-|edm:currentLocation| reference|min 0, max 1|
+|edm:currentLocation| reference|min 0, max unbounded|
 |edm:hasMet| reference|min 0, max unbounded|
 |edm:hasType| reference or literal|min 0, max unbounded|
 |edm:incorporates| reference|min 0, max unbounded|
