@@ -82,7 +82,7 @@ Properties that can be applied:
 |**dcterms:spatial**| literal or reference|min 0, max unbounded|
 |**dcterms:tableOfContents**| literal or reference|min 0, max unbounded|
 |**dcterms:temporal**| literal or reference|min 0, max unbounded|
-|**edm:currentLocation**| reference|min 0, max 1|
+|**edm:currentLocation**| reference|min 0, max unbounded|
 |**edm:hasMet**| reference|min 0, max unbounded|
 |**edm:hasType**| reference or literal|min 0, max unbounded|
 |**edm:incorporates**| reference|min 0, max unbounded|
@@ -144,7 +144,7 @@ Properties that can be applied:
 |**dcterms:spatial**| literal or reference|min 0, max unbounded|
 |**dcterms:tableOfContents**| literal or reference|min 0, max unbounded|
 |**dcterms:temporal**| literal or reference|min 0, max unbounded|
-|**edm:currentLocation**| reference|min 0, max 1|
+|**edm:currentLocation**| reference|min 0, max unbounded|
 |**edm:hasMet**| reference|min 0, max unbounded|
 |**edm:hasType**| reference or literal|min 0, max unbounded|
 |**edm:incorporates**| reference|min 0, max unbounded|
@@ -189,6 +189,7 @@ Properties that can be applied:
 |**edm:rights**| reference|min 1, max 1|
 |**edm:ugc**| literal (true)|min 0, max 1|
 |ore:aggregates (in principle only stated via edm:hasView and edm:aggregatedCHO statements)’‘‘| reference|min 0, max unbounded|
+|**dpla:intermediateProvider**| literal or reference|min 0, max 1|
 
 - Europeana Aggregation: resource of type edm:EuropeanaAggregation
 
@@ -205,6 +206,7 @@ Properties that can be applied:
 |**edm:preview**| reference to the Europeana cached thumbnail|min 0, max 1|
 |**edm:rights**| reference|min 0, max 1|
 |**ore:aggregates**| reference (of the provider's aggregation)|min 0, max unbounded|
+|**dpla:intermediateProvider**| literal or reference|min 0, max 1|
 
 <a name='edmWebresource'/>
 ### edm:WebResource for digital representations[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:WebResourcefordigitalrepresentations)
@@ -226,6 +228,7 @@ Properties that can be applied:
 |**dcterms:isPartOf**| reference|min 0, max unbounded|
 |**dcterms:issued**| literal or reference|min 0, max unbounded|
 |**edm:isNextInSequence**| reference|min 0, max unbounded|
+|**edm:preview**| reference to the Europeana cached thumbnail|min 0, max 1|
 |**edm:rights**| reference(URI)|min 0, max 1|
 |**owl:sameAs**| reference|min 0, max unbounded|
 |**edm:codecName**| literal|min 0, max 1|
@@ -244,6 +247,7 @@ Properties that can be applied:
 |**ebucore:orientation**| literal|min 0, max 1|
 |**ebucore:audiochannelNumber**| literal|min 0, max 1|
 |**rdf:type**| reference|min 0, max 1|
+|**wdrs:describedby**| reference|min 0, max 1|
 
 
 ## Classes for contextual resources[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#Classesforcontextualresources)
@@ -486,7 +490,7 @@ Properties that can be applied:
 |dcterms:spatial| literal or reference|min 0, max unbounded|
 |dcterms:tableOfContents| literal or reference|min 0, max unbounded|
 |dcterms:temporal| literal or reference|min 0, max unbounded|
-|edm:currentLocation| reference|min 0, max 1|
+|edm:currentLocation| reference|min 0, max unbounded|
 |edm:hasMet| reference|min 0, max unbounded|
 |edm:hasType| reference or literal|min 0, max unbounded|
 |edm:incorporates| reference|min 0, max unbounded|
