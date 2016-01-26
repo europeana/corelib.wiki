@@ -82,7 +82,7 @@ Properties that can be applied:
 |**dcterms:spatial**| literal or reference|min 0, max unbounded|
 |**dcterms:tableOfContents**| literal or reference|min 0, max unbounded|
 |**dcterms:temporal**| literal or reference|min 0, max unbounded|
-|**edm:currentLocation**| reference|min 0, max unbounded|
+|**edm:currentLocation**| reference|min 0, max 1|
 |**edm:hasMet**| reference|min 0, max unbounded|
 |**edm:hasType**| reference or literal|min 0, max unbounded|
 |**edm:incorporates**| reference|min 0, max unbounded|
@@ -144,7 +144,7 @@ Properties that can be applied:
 |**dcterms:spatial**| literal or reference|min 0, max unbounded|
 |**dcterms:tableOfContents**| literal or reference|min 0, max unbounded|
 |**dcterms:temporal**| literal or reference|min 0, max unbounded|
-|**edm:currentLocation**| reference|min 0, max unbounded|
+|**edm:currentLocation**| reference|min 0, max 1|
 |**edm:hasMet**| reference|min 0, max unbounded|
 |**edm:hasType**| reference or literal|min 0, max unbounded|
 |**edm:incorporates**| reference|min 0, max unbounded|
@@ -181,6 +181,7 @@ Properties that can be applied:
 |**edm:aggregatedCHO**| reference (of the item)|min 1, max 1|
 |**edm:dataProvider**| literal or reference _(later, once we have a provider's file)_|min 1, max 1|
 |**edm:hasView**| reference|min 0, max unbounded|
+|**edm:intermediateProvider**| literal or reference| min 0, max unbounded|
 |**edm:isShownAt**| reference|min 0, max 1 -- Either isShownBy OR isShownAt is Mandatory|
 |**edm:isShownBy**| reference|min 0, max 1 -- Either isShownBy OR isShownAt is Mandatory|
 |**edm:object**| reference|min 0, max 1|
@@ -189,7 +190,7 @@ Properties that can be applied:
 |**edm:rights**| reference|min 1, max 1|
 |**edm:ugc**| literal (true)|min 0, max 1|
 |ore:aggregates (in principle only stated via edm:hasView and edm:aggregatedCHO statements)’‘‘| reference|min 0, max unbounded|
-|**dpla:intermediateProvider**| literal or reference|min 0, max 1|
+
 
 - Europeana Aggregation: resource of type edm:EuropeanaAggregation
 
@@ -206,7 +207,7 @@ Properties that can be applied:
 |**edm:preview**| reference to the Europeana cached thumbnail|min 0, max 1|
 |**edm:rights**| reference|min 0, max 1|
 |**ore:aggregates**| reference (of the provider's aggregation)|min 0, max unbounded|
-|**dpla:intermediateProvider**| literal or reference|min 0, max 1|
+
 
 <a name='edmWebresource'/>
 ### edm:WebResource for digital representations[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:WebResourcefordigitalrepresentations)
@@ -247,6 +248,7 @@ Properties that can be applied:
 |**ebucore:orientation**| literal|min 0, max 1|
 |**ebucore:audiochannelNumber**| literal|min 0, max 1|
 |**rdf:type**| reference|min 0, max 1|
+|**svcs:has_service**| reference|min 0, max unbounded|
 |**wdrs:describedby**| reference|min 0, max 1|
 
 
@@ -384,6 +386,7 @@ Properties that can be applied:
 | **odrl:inheritFrom**| ref| min 1, max 1|
 | **cc:deprecatedOn**| ref| min 0, max 1|
 
+
 <a name='dcatDataset'/>
 ### dcat:Dataset[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#dcat:Dataset)
 
@@ -399,7 +402,14 @@ Properties that can be applied:
 ### edm:FullTextResource
 This class has been created for the Technical Metadata Profile to be used with rdf:type to indicate that an edm:WebResource is a full-text resource.
 
+<a name='svcsService'/>
+### svcs:Service[ (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#svcs:Service]
 
+Properties that can be applied:
+
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
+|**dcterms:conformsTo**| reference|min 1, max 1|
 
 #### skos:ConceptScheme[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#skos:ConceptScheme)
 
