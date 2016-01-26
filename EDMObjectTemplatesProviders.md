@@ -60,7 +60,7 @@ Info sources:
 |**dcterms:spatial**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage or dcterms:spatial is mandatory|
 |**dcterms:tableOfContents**|literal or reference| min 0, max unbounded|
 |**dcterms:temporal**|literal or reference| min 0, max unbounded|
-|**edm:currentLocation**|reference| min 0, max unbounded|
+|**edm:currentLocation**|reference| min 0, min 1|
 |**edm:hasMet**|reference| min 0, max unbounded|
 |**edm:hasType**|reference or literal| min 0, max unbounded|
 |**edm:incorporates**|reference| min 0, max unbounded|
@@ -94,6 +94,7 @@ Properties that can be applied:
 |**edm:aggregatedCHO**| reference (of the item)|min 1, max 1|
 |**edm:dataProvider**| literal or reference _(later, once we have a provider's file)_|min 1, max 1|
 |**edm:hasView**| reference|min 0, max unbounded|
+|**edm:intermediateProvider**| literal or reference|min 0, max unbounded|
 |**edm:isShownAt**| reference|min 0, max 1 -- Either isShownBy OR isShownAt is Mandatory|
 |**edm:isShownBy**| reference|min 0, max 1 -- Either isShownBy OR isShownAt is Mandatory|
 |**edm:object**| reference|min 0, max 1|
@@ -102,7 +103,6 @@ Properties that can be applied:
 |**edm:rights**| reference|min 1, max 1|
 |**edm:ugc**| literal (true)|min 0, max 1|
 |edm:unstored| literal|min 0, max unbounded|
-|**dpla:intermediateProvider**| literal ore reference|min 0, max unbounded|
 
 <a name='edmWebresource'/>
 ### edm:WebResource for digital representations[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:WebResourcefordigitalrepresentations)
@@ -128,6 +128,7 @@ Properties that can be applied:
 |**edm:isNextInSequence**| reference|min 0, max unbounded|
 |**edm:rights**| reference(URI)|min 0, max 1|
 |**owl:sameAs**| reference|min 0, max unbounded|
+|**svcs:has_service**| reference| min 0, max unbounded|
 |**wdrs:describedby**| reference|min 0, max 1|
 
 ## Classes for contextual resources[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#Classesforcontextualresources)
@@ -254,8 +255,17 @@ Properties that can be applied:
 
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
-|**odrl:inheritFrom**| ref|min 1, max 1|
-|**cc:deprecatedOn**| ref|min 0, max 1|
+|**odrl:inheritFrom**| reference|min 1, max 1|
+|**cc:deprecatedOn**| reference|min 0, max 1|
+
+<a name='svcsService'/>
+### svcs:Service[ (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#svcs:Service]
+
+Properties that can be applied:
+
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
+|**dcterms:conformsTo**| reference|min 1, max 1|
 
 <a name='skosConceptScheme'/>
 #### skos:ConceptScheme[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#skos:ConceptScheme)
