@@ -259,13 +259,14 @@ Properties that can be applied:
 |**cc:deprecatedOn**| reference|min 0, max 1|
 
 <a name='svcsService'/>
-### svcs:Service[ (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#svcs:Service]
+### svcs:Service
 
 Properties that can be applied:
 
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
-|**dcterms:conformsTo**| reference|min 1, max 1|
+|**dcterms:conformsTo**| reference|min 0, max 1|
+|**doap:implements**| reference|min 1, max 1|
 
 <a name='skosConceptScheme'/>
 #### skos:ConceptScheme[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#skos:ConceptScheme)
