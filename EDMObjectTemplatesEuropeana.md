@@ -409,7 +409,8 @@ Properties that can be applied:
 
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
-|**dcterms:conformsTo**| reference|min 1, max 1|
+|**dcterms:conformsTo**| reference|min 0, max 1|
+|**doap:implements**| reference|min 1, max 1|
 
 #### skos:ConceptScheme[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#skos:ConceptScheme)
 
