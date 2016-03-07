@@ -1,6 +1,6 @@
 Welcome to the corelib wiki!
 
 EDM references:
-* [[EDM roadmap]]
+* [[EDMRoadmap]]
 * [[EDMObjectTemplatesProviders]]
 * [[EDMObjectTemplatesEuropeana]]
