@@ -24,7 +24,7 @@ Info sources:
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
 |**dc:contributor**|literal or reference| min 0, max unbounded|
-|**dc:coverage**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage or dcterms:spatial is mandatory|
+|**dc:coverage**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage,  dcterms:spatial or dcterms:temporal is mandatory|
 |**dc:creator**|literal or reference| min 0, max unbounded|
 |**dc:date**|literal or reference| min 0, max unbounded|
 |**dc:description**|literal or reference| min 0, max unbounded - either dc:description or dc:title is mandatory|
@@ -35,9 +35,9 @@ Info sources:
 |**dc:relation**|literal or reference| min 0, max unbounded|
 |**dc:rights**|literal or reference| min 0, max unbounded|
 |**dc:source**|literal or reference| min 0, max unbounded|
-|**dc:subject**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage or dcterms:spatial is mandatory|
+|**dc:subject**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage,  dcterms:spatial or dcterms:temporal is mandatory|
 |**dc:title**|literal| min 0, max unbounded - either dc:title or dc:description is mandatory|
-|**dc:type**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage or dcterms:spatial is mandatory|
+|**dc:type**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage,  dcterms:spatial or dcterms:temporal is mandatory|
 |**dcterms:alternative**|literal| min 0, max unbounded|
 |**dcterms:conformsTo**|literal or reference| min 0, max unbounded|
 |**dcterms:created**|literal or reference| min 0, max unbounded|
@@ -57,9 +57,9 @@ Info sources:
 |**dcterms:references**|literal or reference| min 0, max unbounded|
 |**dcterms:replaces**|literal or reference| min 0, max unbounded|
 |**dcterms:requires**|literal or reference| min 0, max unbounded|
-|**dcterms:spatial**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage or dcterms:spatial is mandatory|
+|**dcterms:spatial**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage,  dcterms:spatial or dcterms:temporal is mandatory|
 |**dcterms:tableOfContents**|literal or reference| min 0, max unbounded|
-|**dcterms:temporal**|literal or reference| min 0, max unbounded|
+|**dcterms:temporal**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dc:coverage,  dcterms:spatial or dcterms:temporal is mandatory|
 |**edm:currentLocation**|reference| min 0, min 1|
 |**edm:hasMet**|reference| min 0, max unbounded|
 |**edm:hasType**|reference or literal| min 0, max unbounded|
