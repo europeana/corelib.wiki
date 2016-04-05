@@ -226,6 +226,7 @@ Properties that can be applied:
 |**dcterms:extent**| literal or reference|min 0, max unbounded|
 |**dcterms:hasPart**| reference|min 0, max unbounded|
 |**dcterms:isFormatOf**| literal or reference|min 0, max unbounded|
+|**dcterms:isReferencedBy**|literal or reference| min 0, max unbounded|
 |**dcterms:isPartOf**| reference|min 0, max unbounded|
 |**dcterms:issued**| literal or reference|min 0, max unbounded|
 |**edm:isNextInSequence**| reference|min 0, max unbounded|
@@ -249,7 +250,7 @@ Properties that can be applied:
 |**ebucore:audiochannelNumber**| literal|min 0, max 1|
 |**rdf:type**| reference|min 0, max 1|
 |**svcs:has_service**| reference|min 0, max unbounded|
-|**wdrs:describedby**| reference|min 0, max 1|
+
 
 
 ## Classes for contextual resources[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#Classesforcontextualresources)
