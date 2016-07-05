@@ -94,7 +94,7 @@ Properties that can be applied:
 |**edm:isSuccessorOf**| reference|min 0, max unbounded|
 |**edm:realizes**| reference|min 0, max unbounded|
 |**edm:type**| literal (TEXT-VIDEO-SOUND-IMAGE-3D)|min 1, max1|
-|edm:unstored| literal|min 0, max unbounded|
+|edm:unstored **DEPRECATED**| literal|min 0, max unbounded|
 |edm:wasPresentAt| reference|min 0, max unbounded|
 |**ore:proxyFor**| reference|min 1, max 1|
 |**ore:proxyIn**| reference|min 1, max unbounded|
@@ -157,7 +157,7 @@ Properties that can be applied:
 |**edm:realizes**| reference|min 0, max unbounded|
 |edm:wasPresentAt| reference|min 0, max unbounded|
 |**edm:europeanaProxy**| literal (true)|min 0, max 1|
-|**edm:userTag**| literal|min 0, max unbounded|
+|edm:userTag **DEPRECATED**| literal|min 0, max unbounded|
 |**edm:year**| literal|min 0, max unbounded|
 |**ore:proxyFor**| reference|min 1, max 1|
 |**ore:proxyIn**| reference|min 1, max unbounded|
@@ -308,9 +308,12 @@ Properties that can be applied:
 |**edm:organizationDomain**| literal or reference|min 1, max 1|
 |**edm:organizationSector**| literal or reference|min 1, max 1|
 |**edm:geographicLevel**| literal or reference|min 1, max 1|
+|edm:language|literal or ref|min 1, max 1|
 |**edm:country**| literal or reference|min 1, max 1|
 |**edm:europeanaRole**| literal or reference|min 1, max 1|
 |**foaf:homepage**| reference|min 0, max 1|
+|foaf:logo| reference|min 0, max 1|
+|owlSameAs| reference|min 0, max unbounded|
 
 <a name='edmPlace'/>
 ### edm:Place[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Place)
@@ -394,10 +397,15 @@ Properties that can be applied:
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
 | **edm:datasetName**| literal |min 1, max 1|
-| **edm:provider** |reference (to a foaf:organisation) |min 1, max 1|
+|dc:description|literal|min 0, max unbounded|
 | **dc:identifier** |literal |min 0, max unbounded|
 | **dcterms:created**| literal| min 1, max 1|
 | **dcterms:extent** |literal| min 0, max 1|
+|dcterms:replaces|literal or ref| min 0, max unbounded| 
+|dcterms:isReplacedBy|literal or ref| min 0, max unbounded| 
+|edm:language|literal or ref|min 1, max 1|
+|edm:country| literal or reference|min 1, max 1|
+| **edm:provider** |reference (to a foaf:organisation) |min 1, max 1|
 | **adms:status** |literal| min 1, max 1|
 
 ### edm:FullTextResource
