@@ -313,7 +313,7 @@ Properties that can be applied:
 |**edm:europeanaRole**| literal or reference|min 1, max 1|
 |**foaf:homepage**| reference|min 0, max 1|
 |foaf:logo| reference|min 0, max 1|
-|owlSameAs| reference|min 0, max unbounded|
+|owl:sameAs| reference|min 0, max unbounded|
 
 <a name='edmPlace'/>
 ### edm:Place[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Place)
