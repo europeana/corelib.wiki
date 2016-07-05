@@ -102,7 +102,7 @@ Properties that can be applied:
 |**dc:rights**| reference or literal|min 0, max unbounded|
 |**edm:rights**| reference|min 1, max 1|
 |**edm:ugc**| literal (true)|min 0, max 1|
-|edm:unstored| literal|min 0, max unbounded|
+|edm:unstored **DEPRECATED**| literal|min 0, max unbounded|
 
 <a name='edmWebresource'/>
 ### edm:WebResource for digital representations[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:WebResourcefordigitalrepresentations)
