@@ -404,7 +404,7 @@ Properties that can be applied:
 |dcterms:replaces|literal or ref| min 0, max unbounded| 
 |dcterms:isReplacedBy|literal or ref| min 0, max unbounded| 
 |edm:language|literal or ref|min 1, max 1|
-|edm:country| literal or reference|min 1, max 1|
+|edm:country| literal or ref|min 1, max 1|
 | **edm:provider** |reference (to a foaf:organisation) |min 1, max 1|
 | **adms:status** |literal| min 1, max 1|
 
