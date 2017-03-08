@@ -229,6 +229,7 @@ Properties that can be applied:
 |**dcterms:isReferencedBy**|literal or reference| min 0, max unbounded|
 |**dcterms:isPartOf**| reference|min 0, max unbounded|
 |**dcterms:issued**| literal or reference|min 0, max unbounded|
+|**dc:type**| literal or reference|min 0, max unbounded|
 |**edm:isNextInSequence**| reference|min 0, max unbounded|
 |**edm:preview**| reference to the Europeana cached thumbnail|min 0, max 1|
 |**edm:rights**| reference(URI)|min 0, max 1|
@@ -418,8 +419,8 @@ Properties that can be applied:
 
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
-|**dcterms:conformsTo**| reference|min 0, max 1|
-|**doap:implements**| reference|min 1, max 1|
+|**dcterms:conformsTo**| reference|min 1, max unbounded|
+|**doap:implements**| reference|min 0, max unbounded|
 
 #### skos:ConceptScheme[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#skos:ConceptScheme)
 
