@@ -60,7 +60,7 @@ Info sources:
 |**dcterms:spatial**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type,dcterms:spatial or dcterms:temporal is mandatory|
 |**dcterms:tableOfContents**|literal or reference| min 0, max unbounded|
 |**dcterms:temporal**|literal or reference| min 0, max unbounded - one of dc:subject, dc:type, dcterms:spatial or dcterms:temporal is mandatory|
-|**edm:currentLocation**|reference| min 0, min 1|
+|**edm:currentLocation**|literal or reference| min 0, min 1|
 |**edm:hasMet**|reference| min 0, max unbounded|
 |**edm:hasType**|reference or literal| min 0, max unbounded|
 |**edm:incorporates**|reference| min 0, max unbounded|
@@ -267,8 +267,8 @@ Properties that can be applied:
 
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
-|**dcterms:conformsTo**| reference|min 0, max 1|
-|**doap:implements**| reference|min 1, max 1|
+|**dcterms:conformsTo**| reference|min 1, max unbounded|
+|**doap:implements**| reference|min 0, max unbounded|
 
 <a name='skosConceptScheme'/>
 #### skos:ConceptScheme[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#skos:ConceptScheme)
@@ -360,7 +360,7 @@ Properties that can be applied:
 |dcterms:spatial| literal or reference|min 0, max unbounded|
 |dcterms:tableOfContents| literal or reference|min 0, max unbounded|
 |dcterms:temporal| literal or reference|min 0, max unbounded|
-|edm:currentLocation| reference|min 0, max unbounded|
+|edm:currentLocation| literal or reference|min 0, max unbounded|
 |edm:hasMet| reference|min 0, max unbounded|
 |edm:hasType| reference or literal|min 0, max unbounded|
 |edm:incorporates| reference|min 0, max unbounded|
