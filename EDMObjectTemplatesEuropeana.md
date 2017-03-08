@@ -413,7 +413,7 @@ Properties that can be applied:
 This class has been created for the Technical Metadata Profile to be used with rdf:type to indicate that an edm:WebResource is a full-text resource.
 
 <a name='svcsService'/>
-### svcs:Service[ (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#svcs:Service]
+### svcs:Service
 
 Properties that can be applied:
 
