@@ -9,7 +9,7 @@ For introduction and general documentation on this page, see [http://old.europe
 ## Core EDM resources[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#CoreEDMresources)
 
 <a name='edmProvidedCHO'/>
-### edm:ProvidedCHO[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:ProvidedCHO)
+### [edm:ProvidedCHO](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:ProvidedCHO))
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
 
@@ -77,7 +77,7 @@ Info sources:
 |rdf:type| reference| min 0, max unbounded|
 
 <a name='oreAggregation'/>
-### ore:Aggregation[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#ore:Aggregation)
+### [ore:Aggregation](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#ore:Aggregation)
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
 
@@ -133,7 +133,7 @@ Properties that can be applied:
 |**svcs:has_service**| reference| min 0, max unbounded|
 
 
-## Classes for contextual resources[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#Classesforcontextualresources)
+## [Classes for contextual resources](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#Classesforcontextualresources)
 
 <a name='edmAgent'/>
 ### edm:Agent[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:Agent)
@@ -176,7 +176,7 @@ Properties that can be applied:
 **General "begin" and "end" properties can be used to indicate start date and end date but providers are encouraged to use the specialisations**
 
 <a name='edmPlace'/>
-### edm:Place[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:Place)
+### [edm:Place](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:Place)
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
 
@@ -204,7 +204,7 @@ Properties that can be applied:
 |**owl:sameAs**| reference (to a Place)|min 0, max unbounded|
 
 <a name='edmTimespan'/>
-### edm:TimeSpan[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:TimeSpan)
+### [edm:TimeSpan](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:TimeSpan)
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
 
@@ -249,7 +249,7 @@ Properties that can be applied:
 |**skos:inScheme** (_URI should resolve to something meaningful_)| reference (to a ConceptScheme)|min 0, max unbounded|
 
 <a name='ccLicense'/>
-### cc:License[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#cc:License)
+### [cc:License](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#cc:License)
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
 
@@ -271,7 +271,7 @@ Properties that can be applied:
 |**doap:implements**| reference|min 0, max unbounded|
 
 <a name='skosConceptScheme'/>
-#### skos:ConceptScheme[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#skos:ConceptScheme)
+#### [skos:ConceptScheme](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#skos:ConceptScheme)
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
 
@@ -287,7 +287,7 @@ Properties that can be applied:
 |skos:note| literal|min 0, max unbounded|
 
 <a name='edmEvent'/>
-### edm:Event[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:Event)
+### [edm:Event](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:Event)
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
 
@@ -313,7 +313,7 @@ Properties that can be applied:
 |edm:isRelatedTo| reference|min 0, max unbounded|
 
 <a name='edmPhysicalThing'/>
-### edm:PhysicalThing[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:PhysicalThing)
+### [edm:PhysicalThing](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesProviders#edm:PhysicalThing)
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
 
