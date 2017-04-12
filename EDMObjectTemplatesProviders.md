@@ -180,6 +180,7 @@ Properties that can be applied:
 **General "begin" and "end" properties can be used to indicate start date and end date but providers are encouraged to use the specialisations**
 
 <a name='edmPlace'/>
+
 ### edm:Place
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
