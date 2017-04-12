@@ -459,7 +459,8 @@ Properties that can be applied:
 |edm:isRelatedTo| reference|min 0, max unbounded|
 
 <a name='edmPhysicalthing'/>
-### [edm:PhysicalThing (as contextual entities)](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:PhysicalThingascontextualentities)
+### [edm:PhysicalThing (as contextual entities)]
+ (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:PhysicalThingascontextualentities)
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
 
