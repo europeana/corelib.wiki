@@ -206,7 +206,7 @@ Properties that can be applied:
 |**ore:aggregates**| reference (of the provider's aggregation)|min 0, max unbounded|
 
 
-### [edm:WebResource for digital representations](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:WebResourcefordigitalrepresentations)
+### [edm:WebResource for digital representations] (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:WebResourcefordigitalrepresentations)
 
 Properties that can be applied:
 
@@ -288,6 +288,7 @@ Properties that can be applied:
 |**owl:sameAs**| reference (of an Agent)|min 0, max unbounded|
 
 <a name='foafOrganization'/>
+
 ### [foaf:Organization](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#foaf:Organization)
 
 This is a subclass of edm:Agent
@@ -338,6 +339,7 @@ Properties that can be applied:
 |**owl:sameAs**| reference (to a Place)|min 0, max unbounded|
 
 <a name='edmTimespan'/>
+
 ### [edm:TimeSpan](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:TimeSpan)
 
 Info sources:
@@ -377,6 +379,7 @@ Properties that can be applied:
 |**skos:inScheme** (_URI should resolve to something meaningful_)| reference (to a ConceptScheme)|min 0, max unbounded|
 
 <a name='ccLicense'/>
+
 ### [cc:License](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#cc:License)
 
 Properties that can be applied:
@@ -388,6 +391,7 @@ Properties that can be applied:
 
 
 <a name='dcatDataset'/>
+
 ### [dcat:Dataset] (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#dcat:Dataset)
 
 |Properties|Value type|Cardinality|
@@ -408,6 +412,7 @@ Properties that can be applied:
 This class has been created for the Technical Metadata Profile to be used with rdf:type to indicate that an edm:WebResource is a full-text resource.
 
 <a name='svcsService'/>
+
 ### svcs:Service
 
 Properties that can be applied:
@@ -433,6 +438,7 @@ Properties that can be applied:
 |skos:note| literal|min 0, max unbounded|
 
 <a name='edmEvent'/>
+
 ### [edm:Event](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Event)
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
@@ -459,6 +465,7 @@ Properties that can be applied:
 |edm:isRelatedTo| reference|min 0, max unbounded|
 
 <a name='edmPhysicalthing'/>
+
 ### [edm:PhysicalThing (as contextual entities)]
  (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:PhysicalThingascontextualentities)
 
