@@ -250,7 +250,8 @@ Properties that can be applied:
 
 
 
-## [Classes for contextual resources](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#Classesforcontextualresources)
+## [Classes for contextual resources]
+(http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#Classesforcontextualresources)
 
 ### [edm:Agent](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Agent)
 
@@ -363,6 +364,7 @@ Properties that can be applied:
 |**owl:sameAs**| reference (to a Time Span)|min 0, max unbounded|
 
 <a name='skosConcept'/>
+
 ### [skos:Concept](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#skos:Concept)
 
 Properties that can be applied:
