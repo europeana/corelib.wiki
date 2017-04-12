@@ -312,7 +312,7 @@ Properties that can be applied:
 |owl:sameAs| reference|min 0, max unbounded|
 
 <a name='edmPlace'/>
-### edm:Place[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Place)
+### [edm:Place](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Place)
 
 Info sources:
 
@@ -361,7 +361,7 @@ Properties that can be applied:
 |**owl:sameAs**| reference (to a Time Span)|min 0, max unbounded|
 
 <a name='skosConcept'/>
-### skos:Concept[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#skos:Concept)
+### [skos:Concept](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#skos:Concept)
 
 Properties that can be applied:
 
@@ -377,7 +377,7 @@ Properties that can be applied:
 |**skos:inScheme** (_URI should resolve to something meaningful_)| reference (to a ConceptScheme)|min 0, max unbounded|
 
 <a name='ccLicense'/>
-### cc:License[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#cc:License)
+### [cc:License](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#cc:License)
 
 Properties that can be applied:
 
@@ -388,7 +388,7 @@ Properties that can be applied:
 
 
 <a name='dcatDataset'/>
-### dcat:Dataset[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#dcat:Dataset)
+### [dcat:Dataset] (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#dcat:Dataset)
 
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
@@ -417,7 +417,7 @@ Properties that can be applied:
 |**dcterms:conformsTo**| reference|min 1, max unbounded|
 |**doap:implements**| reference|min 0, max unbounded|
 
-#### skos:ConceptScheme[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#skos:ConceptScheme)
+#### [skos:ConceptScheme](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#skos:ConceptScheme)
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
 
@@ -433,7 +433,7 @@ Properties that can be applied:
 |skos:note| literal|min 0, max unbounded|
 
 <a name='edmEvent'/>
-### edm:Event[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Event)
+### [edm:Event](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Event)
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
 
@@ -459,7 +459,7 @@ Properties that can be applied:
 |edm:isRelatedTo| reference|min 0, max unbounded|
 
 <a name='edmPhysicalthing'/>
-### edm:PhysicalThing (as contextual entities)[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:PhysicalThingascontextualentities)
+### [edm:PhysicalThing (as contextual entities)](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:PhysicalThingascontextualentities)
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
 
