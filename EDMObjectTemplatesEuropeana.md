@@ -9,9 +9,7 @@ For introduction and general documentation on this page, see [http://old.europe
 ## Core EDM classes[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#CoreEDMclasses)
 
 <a name='edmProvidedCHO'/>
-### edm:ProvidedCHO\[\](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:ProvidedCHO)
-
-### Test
+### edmProvidedCHO[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:ProvidedCHO)
 
 These "central nodes" are generated from the [CHO data sent by providers](http://europeanalabs.eu/wiki/EDMObjectTemplatesProviders#Items-ingestedCulturalHeritageObjects)
 
