@@ -9,7 +9,7 @@ For introduction and general documentation on this page, see [http://old.europe
 ## Core EDM classes[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#CoreEDMclasses)
 
 <a name='edmProvidedCHO'/>
-### edm:ProvidedCHO[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:ProvidedCHO)
+### edm:ProvidedCHO\[\](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:ProvidedCHO)
 
 ### Test
 
