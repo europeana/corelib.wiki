@@ -78,6 +78,7 @@ Info sources:
 |rdf:type| reference| min 0, max unbounded|
 
 <a name='oreAggregation'/>
+
 ### ore:Aggregation
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
@@ -106,6 +107,7 @@ Properties that can be applied:
 |edm:unstored **DEPRECATED**| literal|min 0, max unbounded|
 
 <a name='edmWebresource'/>
+
 ### edm:WebResource for digital representations
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
@@ -137,6 +139,7 @@ Properties that can be applied:
 ## Classes for contextual resources
 
 <a name='edmAgent'/>
+
 ### edm:Agent
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
@@ -205,6 +208,7 @@ Properties that can be applied:
 |**owl:sameAs**| reference (to a Place)|min 0, max unbounded|
 
 <a name='edmTimespan'/>
+
 ### edm:TimeSpan
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
@@ -232,6 +236,7 @@ Properties that can be applied:
 **General "begin" and "end" properties can be used to indicate start date and end date but providers are encouraged to use the specialisations**
 
 <a name='skosConcept'/>
+
 ### skos:Concept
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
@@ -250,6 +255,7 @@ Properties that can be applied:
 |**skos:inScheme** (_URI should resolve to something meaningful_)| reference (to a ConceptScheme)|min 0, max unbounded|
 
 <a name='ccLicense'/>
+
 ### cc:License
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
@@ -262,6 +268,7 @@ Properties that can be applied:
 |**cc:deprecatedOn**| reference|min 0, max 1|
 
 <a name='svcsService'/>
+
 ### svcs:Service
 
 Properties that can be applied:
@@ -272,6 +279,7 @@ Properties that can be applied:
 |**doap:implements**| reference|min 0, max unbounded|
 
 <a name='skosConceptScheme'/>
+
 #### skos:ConceptScheme
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
@@ -288,6 +296,7 @@ Properties that can be applied:
 |skos:note| literal|min 0, max unbounded|
 
 <a name='edmEvent'/>
+
 ### edm:Event
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
@@ -314,6 +323,7 @@ Properties that can be applied:
 |edm:isRelatedTo| reference|min 0, max unbounded|
 
 <a name='edmPhysicalThing'/>
+
 ### edm:PhysicalThing
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
