@@ -288,7 +288,7 @@ Properties that can be applied:
 |**owl:sameAs**| reference (of an Agent)|min 0, max unbounded|
 
 <a name='foafOrganization'/>
-### foaf:Organization[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#foaf:Organization)
+### [foaf:Organization](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#foaf:Organization)
 
 This is a subclass of edm:Agent
 
@@ -338,7 +338,7 @@ Properties that can be applied:
 |**owl:sameAs**| reference (to a Place)|min 0, max unbounded|
 
 <a name='edmTimespan'/>
-### edm:TimeSpan[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:TimeSpan)
+### [edm:TimeSpan](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:TimeSpan)
 
 Info sources:
 
