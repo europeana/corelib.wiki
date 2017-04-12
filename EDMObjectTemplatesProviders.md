@@ -8,6 +8,7 @@ For introduction and general documentation on this page, see [http://old.europe
 
 ## Core EDM resources
 
+<a name='edmProvidedCHO'/>  
 ### edm:ProvidedCHO
 
 **To create EDM data providers should follow the EDM Mapping Guidelines at [http://pro.europeana.eu/edm-documentation](http://pro.europeana.eu/edm-documentation)**
