@@ -206,7 +206,7 @@ Properties that can be applied:
 |**ore:aggregates**| reference (of the provider's aggregation)|min 0, max unbounded|
 
 
-### [edm:WebResource for digital representations] (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:WebResourcefordigitalrepresentations)
+### [edm:WebResource for digital representations](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:WebResourcefordigitalrepresentations)
 
 Properties that can be applied:
 
@@ -250,8 +250,7 @@ Properties that can be applied:
 
 
 
-## [Classes for contextual resources]
-(http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#Classesforcontextualresources)
+## [Classes for contextual resources](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#Classesforcontextualresources)
 
 ### [edm:Agent](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Agent)
 
@@ -314,6 +313,7 @@ Properties that can be applied:
 |owl:sameAs| reference|min 0, max unbounded|
 
 <a name='edmPlace'/>
+
 ### [edm:Place](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Place)
 
 Info sources:
@@ -468,8 +468,7 @@ Properties that can be applied:
 
 <a name='edmPhysicalthing'/>
 
-### [edm:PhysicalThing (as contextual entities)]
- (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:PhysicalThingascontextualentities)
+### [edm:PhysicalThing (as contextual entities)](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:PhysicalThingascontextualentities)
 
 **Not planned in first EDM impl., see [Dev Team doc](http://europeanalabs.eu/wiki/DevelopmentEdmFirstImplementation)**
 
