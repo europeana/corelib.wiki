@@ -10,6 +10,7 @@ For introduction and general documentation on this page, see [http://old.europe
 
 <a name='edmProvidedCHO'/>
 ### edm:ProvidedCHO[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:ProvidedCHO)
+
 ### Test
 
 These "central nodes" are generated from the [CHO data sent by providers](http://europeanalabs.eu/wiki/EDMObjectTemplatesProviders#Items-ingestedCulturalHeritageObjects)
