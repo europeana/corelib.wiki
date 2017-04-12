@@ -6,7 +6,7 @@ For introduction and general documentation on this page, see [http://old.europe
 
 **Note:** in the following all resources have identifiers, which are left implicit in the documentation. These identifiers could be "external" identifiers, e.g. HTTP URIs.
 
-## Core EDM classes[](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#CoreEDMclasses)  
+## [Core EDM classes](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#CoreEDMclasses)  
 
 <a name='edmProvidedCHO'/>
 ### test
