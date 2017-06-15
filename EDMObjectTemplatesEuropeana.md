@@ -248,8 +248,6 @@ Properties that can be applied:
 |**rdf:type**| reference|min 0, max 1|
 |**svcs:has_service**| reference|min 0, max unbounded|
 
-
-
 ## [Classes for contextual resources](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#Classesforcontextualresources)
 
 ### [edm:Agent](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Agent)
@@ -310,7 +308,7 @@ Properties that can be applied:
 |**edm:europeanaRole**| literal or reference|min 1, max 1|
 |**foaf:homepage**| reference|min 0, max 1|
 |foaf:logo| reference|min 0, max 1|
-|owl:sameAs| reference|min 0, max unbounded|
+|owl:sameAs| reference (to an other Organization)|min 0, max unbounded|
 
 <a name='edmPlace'/>
 
@@ -399,16 +397,20 @@ Properties that can be applied:
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
 | **edm:datasetName**| literal |min 1, max 1|
-|dc:description|literal|min 0, max unbounded|
+| **dc:description** |literal|min 0, max unbounded|
 | **dc:identifier** |literal |min 0, max unbounded|
 | **dcterms:created**| literal| min 1, max 1|
 | **dcterms:extent** |literal| min 0, max 1|
+| **dcterms:modified** |literal or ref| min 0, max 1|
 |dcterms:replaces|literal or ref| min 0, max unbounded| 
 |dcterms:isReplacedBy|literal or ref| min 0, max unbounded| 
-|edm:language|literal or ref|min 1, max 1|
-|edm:country| literal or ref|min 1, max 1|
-| **edm:provider** |reference (to a foaf:organisation) |min 1, max 1|
+| **edm:language**|literal or ref|min 1, max 1|
+| **edm:country** | literal or ref|min 1, max 1|
+| **edm:dataProvider** |reference (to a foaf:Organization) |min 0, max unbounded|
+| **edm:intermediateProvider** |reference (to a foaf:Organization) |min 0, max unbounded|
+| **edm:provider** |reference (to a foaf:Organization) |min 1, max 1|
 | **adms:status** |literal| min 1, max 1|
+| **foaf:logo** |reference| min 0, max 1|
 
 ### edm:FullTextResource
 This class has been created for the Technical Metadata Profile to be used with rdf:type to indicate that an edm:WebResource is a full-text resource.
