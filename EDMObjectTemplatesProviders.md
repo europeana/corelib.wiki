@@ -230,8 +230,8 @@ Properties that can be applied:
 |**edm:begin**| literal|min 0, max 1|
 |**edm:end**| literal|min 0, max 1|
 |**edm:isNextInSequence**| reference (to a Time Span)|min 0, max unbounded|
-|crm:P79F.beginning_is_qualified_by |literal|min 0, max unbounded|
-|crm:P80F.end_is_qualified_by |literal|min 0, max unbounded|
+|crm:P79_beginning_is_qualified_by |literal|min 0, max unbounded|
+|crm:P80_end_is_qualified_by |literal|min 0, max unbounded|
 |**owl:sameAs**| reference (to a Time Span)|min 0, max unbounded|
 
 **General "begin" and "end" properties can be used to indicate start date and end date but providers are encouraged to use the specialisations**
@@ -319,7 +319,7 @@ Properties that can be applied:
 |dc:identifier| literal|min 0, max unbounded|
 |dcterms:hasPart| reference (to an Event)|min 0, max unbounded|
 |dcterms:isPartOf| reference (to an Event)|min 0, max unbounded|
-|crm:P120F.occurs_before| reference (to an Event)|min 0, max unbounded|
+|crm:P12_occurs_before| reference (to an Event)|min 0, max unbounded|
 |edm:hasType| literal or reference (to a Concept)|min 0, max unbounded|
 |edm:isRelatedTo| reference|min 0, max unbounded|
 
