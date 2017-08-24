@@ -319,7 +319,7 @@ Properties that can be applied:
 |dc:identifier| literal|min 0, max unbounded|
 |dcterms:hasPart| reference (to an Event)|min 0, max unbounded|
 |dcterms:isPartOf| reference (to an Event)|min 0, max unbounded|
-|crm:P12_occurs_before| reference (to an Event)|min 0, max unbounded|
+|crm:P120_occurs_before| reference (to an Event)|min 0, max unbounded|
 |edm:hasType| literal or reference (to a Concept)|min 0, max unbounded|
 |edm:isRelatedTo| reference|min 0, max unbounded|
 
