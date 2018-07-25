@@ -163,6 +163,7 @@ Properties that can be applied:
 |rdf:type| reference|min 0, max unbounded|
 
 <a name='oreAggregation'/>
+
 ### [ore:Aggregation](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#ore:Aggregation)
 
 Info sources:
