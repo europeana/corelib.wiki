@@ -26,6 +26,8 @@ Elements that can be applied:
 
 Note: All descriptive metadata for the ingested object is accessible through the proxies. Using owl:sameAs here is meant to enable providers to point to their own (linked data) representation of the object (e.g., for the Swedish aggregator's linked data or the one coming from the National Library of Hungary).
 
+<a name='oreProxy'/>  
+
 ### [ore:Proxy](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#ore:Proxy)
 
 Info sources:
@@ -100,8 +102,6 @@ Properties that can be applied:
 |**ore:proxyIn**| reference|min 1, max unbounded|
 |**owl:sameAs**| reference|min 0, max unbounded|
 |rdf:type| reference|min 0, max unbounded|
-
-<a name='oreProxy'/>  
 
 #### [europeana proxy](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#europeanaproxy)
 
