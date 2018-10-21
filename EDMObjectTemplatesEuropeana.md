@@ -211,7 +211,7 @@ Properties that can be applied:
 |**edm:rights**| reference|min 0, max 1|
 |**ore:aggregates**| reference (of the provider's aggregation)|min 0, max unbounded|
 
-<a name='edmWebResource'/>  
+<a name='edmWebresource'/>  
 
 ### [edm:WebResource for digital representations](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:WebResourcefordigitalrepresentations)
 
@@ -256,6 +256,8 @@ Properties that can be applied:
 |**svcs:has_service**| reference|min 0, max unbounded|
 
 ## [Classes for contextual resources](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#Classesforcontextualresources)
+
+<a name='edmAgent'/> 
 
 ### [edm:Agent](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:Agent)
 
