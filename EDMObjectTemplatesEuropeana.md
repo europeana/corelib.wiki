@@ -8,6 +8,8 @@ For introduction and general documentation on this page, see [http://old.europe
 
 ## [Core EDM classes](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#CoreEDMclasses)  
 
+<a name='edmProvidedCHO'/>  
+
 ### [edm:ProvidedCHO](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:ProvidedCHO)
 
 These "central nodes" are generated from the [CHO data sent by providers](http://europeanalabs.eu/wiki/EDMObjectTemplatesProviders#Items-ingestedCulturalHeritageObjects)
@@ -98,6 +100,8 @@ Properties that can be applied:
 |**ore:proxyIn**| reference|min 1, max unbounded|
 |**owl:sameAs**| reference|min 0, max unbounded|
 |rdf:type| reference|min 0, max unbounded|
+
+<a name='oreProxy'/>  
 
 #### [europeana proxy](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#europeanaproxy)
 
@@ -207,6 +211,7 @@ Properties that can be applied:
 |**edm:rights**| reference|min 0, max 1|
 |**ore:aggregates**| reference (of the provider's aggregation)|min 0, max unbounded|
 
+<a name='edmWebResource'/>  
 
 ### [edm:WebResource for digital representations](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#edm:WebResourcefordigitalrepresentations)
 
