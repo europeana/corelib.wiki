@@ -401,7 +401,7 @@ Properties that can be applied:
 
 <a name='dcatDataset'/>
 
-### [dcat:Dataset] (http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#dcat:Dataset)
+### [dcat:Dataset](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#dcat:Dataset)
 
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
@@ -421,6 +421,8 @@ Properties that can be applied:
 | **adms:status** |literal| min 1, max 1|
 | **foaf:logo** |reference| min 0, max 1|
 
+<a name='edmFullTextResource'/>
+
 ### edm:FullTextResource
 This class has been created for the Technical Metadata Profile to be used with rdf:type to indicate that an edm:WebResource is a full-text resource.
 
@@ -434,6 +436,8 @@ Properties that can be applied:
 |----------|------------|-----------|
 |**dcterms:conformsTo**| reference|min 1, max unbounded|
 |**doap:implements**| reference|min 0, max unbounded|
+
+<a name='skosConceptScheme'/>
 
 #### [skos:ConceptScheme](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#skos:ConceptScheme)
 
