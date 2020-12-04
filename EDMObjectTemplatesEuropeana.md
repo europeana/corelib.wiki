@@ -209,7 +209,7 @@ Properties that can be applied:
 |**edm:language**| literal|min 1, max 1|
 |**edm:preview**| reference to the Europeana cached thumbnail|min 0, max 1|
 |**edm:rights**| reference|min 0, max 1|
-|**ore:aggregates**| reference (of the provider's aggregation)|min 0, max unbounded|
+|ore:aggregates| reference (of the provider's aggregation)|min 0, max unbounded|
 
 <a name='edmWebresource'/>  
 
@@ -359,7 +359,7 @@ Properties that can be applied:
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
 |**skos:prefLabel**| literal|min 0, max 1 per lang tag|
-|**skos:altLabel**, skos:hiddenLabel| literal|min 0, max unbounded|
+|**skos:altLabel**, **skos:hiddenLabel**| literal|min 0, max unbounded|
 |**skos:note**| literal|min 0, max unbounded|
 |**dcterms:hasPart**| reference (to a Time Span )|min 0, max unbounded|
 |**dcterms:isPartOf**| reference (to a Time Span)|min 0, max unbounded|
