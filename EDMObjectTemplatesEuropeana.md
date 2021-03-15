@@ -2,7 +2,7 @@
 
 For introduction and general documentation on this page, see [http://old.europeanalabs.eu/wiki/EDMXMLSchema](http://old.europeanalabs.eu/wiki/EDMXMLSchema)
 
-**The corresponding XML schema can be accessed at [https://github.com/europeana/corelib/tree/master/corelib-edm-definitions/src/main/resources/eu](https://github.com/europeana/corelib/tree/master/corelib-edm-definitions/src/main/resources/eu)**
+**The corresponding XML schema can be accessed at [https://github.com/europeana/metis-framework/tree/develop/metis-schema/src/main/resources/schema_xsds](https://github.com/europeana/metis-framework/tree/develop/metis-schema/src/main/resources/schema_xsds)**
 
 **Note:** in the following all resources have identifiers, which are left implicit in the documentation. These identifiers could be "external" identifiers, e.g. HTTP URIs.
 
