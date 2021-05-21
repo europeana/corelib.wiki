@@ -100,6 +100,7 @@ Properties that can be applied:
 |edm:wasPresentAt| reference|min 0, max unbounded|
 |**ore:proxyFor**| reference|min 1, max 1|
 |**ore:proxyIn**| reference|min 1, max unbounded|
+|**ore:lineage**| reference|min 0, max unbounded|
 |**owl:sameAs**| reference|min 0, max unbounded|
 |rdf:type| reference|min 0, max unbounded|
 
@@ -163,6 +164,7 @@ Properties that can be applied:
 |**edm:year**| literal|min 0, max unbounded|
 |**ore:proxyFor**| reference|min 1, max 1|
 |**ore:proxyIn**| reference|min 1, max unbounded|
+|**ore:lineage**| reference|min 0, max unbounded|
 |**owl:sameAs**| reference|min 0, max unbounded|
 |rdf:type| reference|min 0, max unbounded|
 
