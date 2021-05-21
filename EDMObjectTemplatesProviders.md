@@ -97,6 +97,8 @@ Properties that can be applied:
 |**edm:dataProvider**| literal or reference _(later, once we have a provider's file)_|min 1, max 1|
 |**edm:hasView**| reference|min 0, max unbounded|
 |**edm:intermediateProvider**| literal or reference|min 0, max unbounded|
+|**edm:wasGeneratedBy**| literal (SoftwareAgent-Person)|min 0, max unbounded|
+|**edm:confidenceLevel**| decimal 0 to 1 |min 0, max unbounded|
 |**edm:isShownAt**| reference|min 0, max 1 -- Either isShownBy OR isShownAt is Mandatory|
 |**edm:isShownBy**| reference|min 0, max 1 -- Either isShownBy OR isShownAt is Mandatory|
 |**edm:object**| reference|min 0, max 1|
