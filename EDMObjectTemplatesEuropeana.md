@@ -209,7 +209,7 @@ Properties that can be applied:
 |**edm:completeness** |literal | min 1, max 1|
 |**edm:dataProvider**| literal or reference _(later, once we have a provider's file)_|min 0, max 1|
 |**edm:datasetName**| literal|min 0, max 1|
-|**edm:collectionName**| literal|min 0, max 1|
+|edm:collectionName **DEPRECATED**| literal|min 0, max 1|
 |**edm:country**| literal|min 1, max 1|
 |**edm:hasView**| reference. Unlikely to be needed in this aggregation|min 0, max unbounded|
 |**edm:isShownBy**| reference. Unlikely to be needed in this aggregation|min 0, max 1|
