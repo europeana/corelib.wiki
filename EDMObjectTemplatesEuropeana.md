@@ -201,19 +201,22 @@ Properties that can be applied:
 
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
+|**dc:creator**| with literal "Europeana" as object _later could be a reference_|min 0, max 1|
 |**dcterms:created**| literal |min 1, max 1|
 |**dcterms:modified** |literal | min 0, max 1|
-|**dc:creator**| with literal "Europeana" as object _later could be a reference_|min 0, max 1|
+|**dqv:hasQualityAnnotation**| reference |min 0, max unbounded|
 |**edm:aggregatedCHO**| reference | min 1, max 1|
 |**edm:completeness** |literal | min 1, max 1|
+|**edm:dataProvider**| literal or reference _(later, once we have a provider's file)_|min 0, max 1|
 |**edm:datasetName**| literal|min 0, max 1|
-|**edm:datasetName**| literal|min 0, max 1|
+|**edm:collectionName**| literal|min 0, max 1|
 |**edm:country**| literal|min 1, max 1|
 |**edm:hasView**| reference. Unlikely to be needed in this aggregation|min 0, max unbounded|
 |**edm:isShownBy**| reference. Unlikely to be needed in this aggregation|min 0, max 1|
 |**edm:landingPage**| reference to the URL of Europeana HTML object page|min 0, max 1|
 |**edm:language**| literal|min 1, max 1|
 |**edm:preview**| reference to the Europeana cached thumbnail|min 0, max 1|
+|**edm:provider**| literal or reference _(later, once we have a provider's file)_|min 0, max 1|
 |**edm:rights**| reference|min 0, max 1|
 |ore:aggregates| reference (of the provider's aggregation)|min 0, max unbounded|
 
