@@ -201,8 +201,12 @@ Properties that can be applied:
 
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
+|**dcterms:created**| literal |min 1, max 1|
+|**dcterms:modified** |literal | min 0, max 1|
 |**dc:creator**| with literal "Europeana" as object _later could be a reference_|min 0, max 1|
-|**edm:aggregatedCHO**| reference|min 1, max 1|
+|**edm:aggregatedCHO**| reference | min 1, max 1|
+|**edm:completeness** |literal | min 1, max 1|
+|**edm:datasetName**| literal|min 0, max 1|
 |**edm:datasetName**| literal|min 0, max 1|
 |**edm:country**| literal|min 1, max 1|
 |**edm:hasView**| reference. Unlikely to be needed in this aggregation|min 0, max unbounded|
