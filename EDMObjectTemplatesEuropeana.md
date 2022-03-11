@@ -189,6 +189,7 @@ Properties that can be applied:
 |**edm:intermediateProvider**| literal or reference| min 0, max unbounded|
 |**edm:isShownAt**| reference|min 0, max 1 -- Either isShownBy OR isShownAt is Mandatory|
 |**edm:isShownBy**| reference|min 0, max 1 -- Either isShownBy OR isShownAt is Mandatory|
+|**ore:lineage**| reference|min 0, max unbounded|
 |**edm:object**| reference|min 0, max 1|
 |**edm:provider**| literal or reference _(later, once we have a provider's file)_|min 1, max 1|
 |**dc:rights**| literal or reference|min 0, max unbounded|
@@ -215,6 +216,7 @@ Properties that can be applied:
 |**edm:isShownBy**| reference. Unlikely to be needed in this aggregation|min 0, max 1|
 |**edm:landingPage**| reference to the URL of Europeana HTML object page|min 0, max 1|
 |**edm:language**| literal|min 1, max 1|
+|**ore:lineage**| reference|min 1, max unbounded|
 |**edm:preview**| reference to the Europeana cached thumbnail|min 0, max 1|
 |**edm:provider**| literal or reference _(later, once we have a provider's file)_|min 0, max 1|
 |**edm:rights**| reference|min 0, max 1|
