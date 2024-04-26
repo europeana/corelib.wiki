@@ -369,6 +369,7 @@ Properties that can be applied:
 |----------|------------|-----------|
 |**skos:prefLabel**| literal|min 0, max 1 per lang tag|
 |**skos:altLabel**, **skos:hiddenLabel**| literal|min 0, max unbounded|
+|**skos:notation**| string (+ rdf:datatype| attribute)|min 0, max unbounded|
 |**skos:note**| literal|min 0, max unbounded|
 |**dcterms:hasPart**| reference (to a Time Span )|min 0, max unbounded|
 |**dcterms:isPartOf**| reference (to a Time Span)|min 0, max unbounded|
@@ -392,8 +393,8 @@ Properties that can be applied:
 |**skos:broader, skos:narrower, skos:related**| reference (to a Concept)|min 0, max unbounded|
 |**skos:broadMatch, skos:narrowMatch, skos:relatedMatch**| reference (to a Concept)|min 0, max unbounded|
 |**skos:exactMatch, skos:closeMatch**| reference (to a Concept)|min 0, max unbounded|
-|**skos:note**| literal|min 0, max unbounded|
 |**skos:notation**| string (+ rdf:datatype| attribute)|min 0, max unbounded|
+|**skos:note**| literal|min 0, max unbounded|
 |**skos:inScheme** (_URI should resolve to something meaningful_)| reference (to a ConceptScheme)|min 0, max unbounded|
 
 <a name='ccLicense'/>
