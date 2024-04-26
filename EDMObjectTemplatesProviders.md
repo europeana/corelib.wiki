@@ -226,6 +226,7 @@ Properties that can be applied:
 |----------|------------|-----------|
 |**skos:prefLabel**| literal|min 0, max 1 per lang tag|
 |**skos:altLabel**, **skos:hiddenLabel**| literal|min 0, max unbounded|
+|**skos:notation**| string (+ rdf:datatype| attribute)|min 0, max unbounded|
 |**skos:note**| literal|min 0, max unbounded|
 |**dcterms:hasPart**| reference (to a Time Span )|min 0, max unbounded|
 |**dcterms:isPartOf**| reference (to a Time Span)|min 0, max unbounded|
