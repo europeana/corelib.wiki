@@ -183,7 +183,7 @@ Properties that can be applied:
 
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
-|**dcterms:created**| literal |min 0, max 1|
+|**dcterms:created**| literal |min 1, max 1|
 |**dcterms:modified** |literal | min 0, max 1|
 |**edm:aggregatedCHO**| reference (of the item)|min 1, max 1|
 |**edm:dataProvider**| literal or reference _(later, once we have a provider's file)_|min 1, max 1|
