@@ -247,6 +247,7 @@ Properties that can be applied:
 |**edm:isNextInSequence**| reference|min 0, max unbounded|
 |**edm:preview**| reference to the Europeana cached thumbnail|min 0, max 1|
 |**edm:rights**| reference(URI)|min 0, max 1|
+|**edm:type**| literal |(TEXT-VIDEO-SOUND-IMAGE-3D) min 1, max 1|
 |**owl:sameAs**| reference|min 0, max unbounded|
 |**edm:codecName**| literal|min 0, max 1|
 |**ebucore:hasMimeType**| literal|min 0, max 1|
