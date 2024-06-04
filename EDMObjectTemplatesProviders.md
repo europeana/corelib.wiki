@@ -133,6 +133,7 @@ Properties that can be applied:
 |**dcterms:issued**| literal or reference|min 0, max unbounded|
 |**dc:type**| literal or reference|min 0, max unbounded|
 |**edm:isNextInSequence**| reference|min 0, max unbounded|
+|**edm:type**| literal |(TEXT-VIDEO-SOUND-IMAGE-3D) min 1, max 1|
 |**edm:rights**| reference(URI)|min 0, max 1|
 |**owl:sameAs**| reference|min 0, max unbounded|
 |**svcs:has_service**| reference| min 0, max unbounded|
