@@ -235,20 +235,18 @@ Properties that can be applied:
 |**dc:format**| literal or reference|min 0, max unbounded|
 |**dc:rights**| literal or reference|min 0, max unbounded|
 |**dc:source**| literal or reference|min 0, max unbounded|
+|**dc:type**| literal or reference|min 0, max unbounded|
 |**dcterms:conformsTo**| literal or reference|min 0, max unbounded|
 |**dcterms:created**| literal or reference|min 0, max unbounded|
 |**dcterms:extent**| literal or reference|min 0, max unbounded|
 |**dcterms:hasPart**| reference|min 0, max unbounded|
 |**dcterms:isFormatOf**| literal or reference|min 0, max unbounded|
-|**dcterms:isReferencedBy**|literal or reference| min 0, max unbounded|
 |**dcterms:isPartOf**| reference|min 0, max unbounded|
 |**dcterms:issued**| literal or reference|min 0, max unbounded|
-|**dc:type**| literal or reference|min 0, max unbounded|
 |**edm:isNextInSequence**| reference|min 0, max unbounded|
-|**edm:preview**| reference to the Europeana cached thumbnail|min 0, max 1|
 |**edm:rights**| reference(URI)|min 0, max 1|
-|**edm:type**| literal |(TEXT-VIDEO-SOUND-IMAGE-3D) min 1, max 1|
 |**owl:sameAs**| reference|min 0, max unbounded|
+|**rdf:type**| reference|min 0, max 1|
 |**edm:codecName**| literal|min 0, max 1|
 |**ebucore:hasMimeType**| literal|min 0, max 1|
 |**ebucore:fileByteSize**| literal|min 0, max 1|
@@ -264,8 +262,10 @@ Properties that can be applied:
 |**edm:componentColor**| literal|min 0, max 6|
 |**ebucore:orientation**| literal|min 0, max 1|
 |**ebucore:audiochannelNumber**| literal|min 0, max 1|
-|**rdf:type**| reference|min 0, max 1|
+|**dcterms:isReferencedBy**|literal or reference| min 0, max unbounded|
+|**edm:preview**| reference to the Europeana cached thumbnail|min 0, max 1|
 |**svcs:has_service**| reference|min 0, max unbounded|
+|**edm:type**| literal |(TEXT-VIDEO-SOUND-IMAGE-3D) min 0, max 1|
 
 ## [Classes for contextual resources](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#Classesforcontextualresources)
 
