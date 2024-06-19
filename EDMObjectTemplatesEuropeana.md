@@ -196,6 +196,7 @@ Properties that can be applied:
 |**dc:rights**| literal or reference|min 0, max unbounded|
 |**edm:rights**| reference|min 1, max 1|
 |**edm:ugc**| literal (true)|min 0, max 1|
+|**iiif:requiredStatement**| reference|min 0, max unbounded|
 |ore:aggregates (in principle only stated via edm:hasView and edm:aggregatedCHO statements)’‘‘| reference|min 0, max unbounded|
 
 
@@ -266,6 +267,7 @@ Properties that can be applied:
 |**edm:preview**| reference to the Europeana cached thumbnail|min 0, max 1|
 |**svcs:has_service**| reference|min 0, max unbounded|
 |**edm:type**| literal |(TEXT-VIDEO-SOUND-IMAGE-3D) min 0, max 1|
+|**iiif:requiredStatement**| reference|min 0, max unbounded|
 
 ## [Classes for contextual resources](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#Classesforcontextualresources)
 
