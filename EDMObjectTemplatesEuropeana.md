@@ -452,6 +452,18 @@ Properties that can be applied:
 |**dcterms:conformsTo**| reference|min 1, max unbounded|
 |**doap:implements**| reference|min 0, max unbounded|
 
+<a name='svcsService'/>
+
+### edm:AttributionStatement
+
+Properties that can be applied:
+
+|Properties|Value type|Cardinality|
+|----------|------------|-----------|
+|**dc:format**| literal| min 1, max 1|
+|**rdf:value**| literal| min 1, max 1|
+
+
 <a name='skosConceptScheme'/>
 
 #### [skos:ConceptScheme](http://old.europeanalabs.eu/wiki/EDMObjectTemplatesEuropeana#skos:ConceptScheme)
