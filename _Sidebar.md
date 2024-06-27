@@ -30,7 +30,7 @@
   * [[dcat:Dataset|EDMObjectTemplatesEuropeana#wiki-dcatDataset]]
   * [[edm:FullTextResource|EDMObjectTemplatesEuropeana#wiki-edmFullTextResource]]
   * [[svcs:Service|EDMObjectTemplatesEuropeana#wiki-svcsService]]
-  * [[edm:AttributionStatement|EDMObjectTemplatesEuropeana#wiki-edmAttributionStatement]]
+  * [[edm:ReferenceStatement|EDMObjectTemplatesEuropeana#wiki-edmReferenceStatement]]
   * [[skos:ConceptScheme|EDMObjectTemplatesEuropeana#wiki-skosConceptScheme]]
   * [[edm:Event|EDMObjectTemplatesEuropeana#wiki-edmEvent]]
   * [[edm:Physicalthing|EDMObjectTemplatesEuropeana#wiki-edmPhysicalthing]]
