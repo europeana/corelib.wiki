@@ -454,7 +454,7 @@ Properties that can be applied:
 
 <a name='svcsService'/>
 
-### edm:AttributionStatement
+### edm:ReferenceStatement
 
 Properties that can be applied:
 
