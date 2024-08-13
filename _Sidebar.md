@@ -31,6 +31,7 @@
   * [[edm:FullTextResource|EDMObjectTemplatesEuropeana#wiki-edmFullTextResource]]
   * [[svcs:Service|EDMObjectTemplatesEuropeana#wiki-svcsService]]
   * [[edm:ReferenceStatement|EDMObjectTemplatesEuropeana#wiki-edmReferenceStatement]]
+  * [[as:Delete|EDMObjectTemplatesEuropeana#wiki-asDelete]]
   * [[skos:ConceptScheme|EDMObjectTemplatesEuropeana#wiki-skosConceptScheme]]
   * [[edm:Event|EDMObjectTemplatesEuropeana#wiki-edmEvent]]
   * [[edm:Physicalthing|EDMObjectTemplatesEuropeana#wiki-edmPhysicalthing]]
