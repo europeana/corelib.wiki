@@ -472,8 +472,12 @@ Properties that can be applied:
 |Properties|Value type|Cardinality|
 |----------|------------|-----------|
 |**as:object**| reference| min 1, max 1|
-|**as:context**| reference| min 1, max unbounded|
+|**as:context**| reference (values from the vocabulary of reasons for deletion) | min 1, max unbounded|
 |**as:endTime**| literal| min 1, max 1|
+
+Info sources:
+
+- Vocabulary of reasons for deletion: [definition of the terms](https://europeana.atlassian.net/browse/RD-143?focusedCommentId=129453), [URIs of the terms](https://europeana.atlassian.net/browse/RD-143?focusedCommentId=133307).
 
 <a name='skosConceptScheme'/>
 
