@@ -35,9 +35,9 @@ Info sources:
 - [ESE-EDM mapping rules](http://europeanalabs.eu/wiki/EDMPrototypingTask15#ESE-EDMMappingrules) give a distribution of ESE properties between proxies and aggregations
 - [ORE Specs](http://www.openarchives.org/ore/1.0/datamodel.html)
 
-- Differences between a provider's proxy and europeana Proxy:
+- Some differences between a provider's proxy and europeana Proxy:
     - a provider proxy has edm:unstored and edm:type and a europeana proxy does not.
-    - a europeana proxy has edm:userTag and edm:year and a provider proxy does not.
+    - a europeana proxy has an edm:year and a provider proxy does not.
 
 Properties that can be applied:
 
